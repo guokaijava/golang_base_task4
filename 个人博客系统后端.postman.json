@@ -1,0 +1,877 @@
+{
+    "info": {
+        "name": "个人博客系统后端",
+        "description": "",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "用户注册",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {},
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/user/register",
+                    "path": [
+                        "user",
+                        "register"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "http://localhost:8080/user/register",
+                            "path": [
+                                "user",
+                                "register"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\":\"guokai\",\n    \"email\":\"11@22.com\",\n    \"password\":\"123456\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": [],
+                    "status": "Not Found",
+                    "code": 404,
+                    "_postman_previewlanguage": "text",
+                    "header": [
+                        {
+                            "key": "Content-Type",
+                            "value": "text/plain"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Thu, 18 Sep 2025 06:47:57 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "18"
+                        }
+                    ],
+                    "body": "404 page not found"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "用户登录",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {},
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/user/login",
+                    "path": [
+                        "user",
+                        "login"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "http://localhost:8080/user/login",
+                            "path": [
+                                "user",
+                                "login"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\":\"guokai\",\n    \"password\":\"123456\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": [],
+                    "status": "OK",
+                    "code": 200,
+                    "_postman_previewlanguage": "json",
+                    "header": [
+                        {
+                            "key": "Access-Control-Allow-Headers",
+                            "value": "Content-Type, Authorization"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Methods",
+                            "value": "POST, GET, PUT, DELETE, OPTIONS"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Content-Type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Fri, 19 Sep 2025 04:08:23 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "173"
+                        }
+                    ],
+                    "body": "{\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDEzMDN9.vjULslyp99NRQ4vnycGOSjNXA0tpdhYcc8tGntMSZjo\",\"user_id\":1}"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "新建文章",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {},
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/blog/posts",
+                    "path": [
+                        "blog",
+                        "posts"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDE0MTl9.rhgVC7mXf9-QwexyqpVMFKB4JIvZv21q_y5_g8OqEtM",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "http://localhost:8080/blog/posts",
+                            "path": [
+                                "blog",
+                                "posts"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"title\":\"1111\",\n    \"content\":\"2222\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": [],
+                    "status": "Created",
+                    "code": 201,
+                    "_postman_previewlanguage": "json",
+                    "header": [
+                        {
+                            "key": "Access-Control-Allow-Headers",
+                            "value": "Content-Type, Authorization"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Methods",
+                            "value": "POST, GET, PUT, DELETE, OPTIONS"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Content-Type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Fri, 19 Sep 2025 04:38:07 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "32"
+                        }
+                    ],
+                    "body": "{\"message\":\"文章创建成功\"}"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "获取文章列表",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "GET",
+                "body": {},
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/blog/posts",
+                    "path": [
+                        "blog",
+                        "posts"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDE0MTl9.rhgVC7mXf9-QwexyqpVMFKB4JIvZv21q_y5_g8OqEtM",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "http://localhost:8080/blog/posts",
+                            "path": [
+                                "blog",
+                                "posts"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "undefined": ""
+                        }
+                    },
+                    "cookie": [],
+                    "status": "OK",
+                    "code": 200,
+                    "_postman_previewlanguage": "json",
+                    "header": [
+                        {
+                            "key": "Access-Control-Allow-Headers",
+                            "value": "Content-Type, Authorization"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Methods",
+                            "value": "POST, GET, PUT, DELETE, OPTIONS"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Content-Type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Fri, 19 Sep 2025 06:28:21 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "359"
+                        }
+                    ],
+                    "body": "{\"posts\":[{\"ID\":1,\"CreatedAt\":\"2025-09-19T12:38:07.556+08:00\",\"UpdatedAt\":\"2025-09-19T12:38:07.556+08:00\",\"DeletedAt\":null,\"Title\":\"1111\",\"Content\":\"2222\",\"UserID\":1,\"Comments\":null},{\"ID\":2,\"CreatedAt\":\"2025-09-19T14:26:12.427+08:00\",\"UpdatedAt\":\"2025-09-19T14:26:12.427+08:00\",\"DeletedAt\":null,\"Title\":\"111133\",\"Content\":\"2222\",\"UserID\":1,\"Comments\":null}]}"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "获取某个文章",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "GET",
+                "body": {},
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDE0MTl9.rhgVC7mXf9-QwexyqpVMFKB4JIvZv21q_y5_g8OqEtM",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "http://localhost:8080/blog/posts/1",
+                    "path": [
+                        "blog",
+                        "posts",
+                        "1"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDE0MTl9.rhgVC7mXf9-QwexyqpVMFKB4JIvZv21q_y5_g8OqEtM",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "http://localhost:8080/blog/posts/1",
+                            "path": [
+                                "blog",
+                                "posts",
+                                "1"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "undefined": ""
+                        }
+                    },
+                    "cookie": [],
+                    "status": "OK",
+                    "code": 200,
+                    "_postman_previewlanguage": "json",
+                    "header": [
+                        {
+                            "key": "Access-Control-Allow-Headers",
+                            "value": "Content-Type, Authorization"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Methods",
+                            "value": "POST, GET, PUT, DELETE, OPTIONS"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Content-Type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Fri, 19 Sep 2025 06:32:54 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "179"
+                        }
+                    ],
+                    "body": "{\"post\":{\"ID\":1,\"CreatedAt\":\"2025-09-19T12:38:07.556+08:00\",\"UpdatedAt\":\"2025-09-19T12:38:07.556+08:00\",\"DeletedAt\":null,\"Title\":\"1111\",\"Content\":\"2222\",\"UserID\":1,\"Comments\":[]}}"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "更新某个文章",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "PUT",
+                "body": {},
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/blog/posts/1",
+                    "path": [
+                        "blog",
+                        "posts",
+                        "1"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDE0MTl9.rhgVC7mXf9-QwexyqpVMFKB4JIvZv21q_y5_g8OqEtM",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "http://localhost:8080/blog/posts/1",
+                            "path": [
+                                "blog",
+                                "posts",
+                                "1"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"title\":\"666\",\n    \"content\":\"888\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": [],
+                    "status": "OK",
+                    "code": 200,
+                    "_postman_previewlanguage": "json",
+                    "header": [
+                        {
+                            "key": "Access-Control-Allow-Headers",
+                            "value": "Content-Type, Authorization"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Methods",
+                            "value": "POST, GET, PUT, DELETE, OPTIONS"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Content-Type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Fri, 19 Sep 2025 06:35:29 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "152"
+                        }
+                    ],
+                    "body": "{\"ID\":0,\"CreatedAt\":\"0001-01-01T00:00:00Z\",\"UpdatedAt\":\"0001-01-01T00:00:00Z\",\"DeletedAt\":null,\"Title\":\"666\",\"Content\":\"888\",\"UserID\":0,\"Comments\":null}"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "删除某个文章",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "DELETE",
+                "body": {},
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/blog/posts/2",
+                    "path": [
+                        "blog",
+                        "posts",
+                        "2"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "DELETE",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDE0MTl9.rhgVC7mXf9-QwexyqpVMFKB4JIvZv21q_y5_g8OqEtM",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "http://localhost:8080/blog/posts/2",
+                            "path": [
+                                "blog",
+                                "posts",
+                                "2"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "undefined": ""
+                        }
+                    },
+                    "cookie": [],
+                    "status": "OK",
+                    "code": 200,
+                    "_postman_previewlanguage": "json",
+                    "header": [
+                        {
+                            "key": "Access-Control-Allow-Headers",
+                            "value": "Content-Type, Authorization"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Methods",
+                            "value": "POST, GET, PUT, DELETE, OPTIONS"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Content-Type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Fri, 19 Sep 2025 06:37:08 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "39"
+                        }
+                    ],
+                    "body": "{\"message\":\"Post deleted successfully\"}"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "创建评论",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {},
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/blog/posts/1/comments",
+                    "path": [
+                        "blog",
+                        "posts",
+                        "1",
+                        "comments"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDE0MTl9.rhgVC7mXf9-QwexyqpVMFKB4JIvZv21q_y5_g8OqEtM",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "http://localhost:8080/blog/posts/1/comments",
+                            "path": [
+                                "blog",
+                                "posts",
+                                "1",
+                                "comments"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"content\":\"helloworld\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": [],
+                    "status": "Created",
+                    "code": 201,
+                    "_postman_previewlanguage": "json",
+                    "header": [
+                        {
+                            "key": "Access-Control-Allow-Headers",
+                            "value": "Content-Type, Authorization"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Methods",
+                            "value": "POST, GET, PUT, DELETE, OPTIONS"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Content-Type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Fri, 19 Sep 2025 06:49:20 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "32"
+                        }
+                    ],
+                    "body": "{\"message\":\"评论创建成功\"}"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "获取文章评论",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "GET",
+                "body": {},
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/blog/posts/1/comments",
+                    "path": [
+                        "blog",
+                        "posts",
+                        "1",
+                        "comments"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "protocol": "http",
+                    "port": "8080",
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "成功",
+                    "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiVXNlcm5hbWUiOiJndW9rYWkiLCJFeHBpcmVzQXQiOjE3NTgzNDE0MTl9.rhgVC7mXf9-QwexyqpVMFKB4JIvZv21q_y5_g8OqEtM",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "http://localhost:8080/blog/posts/1/comments",
+                            "path": [
+                                "blog",
+                                "posts",
+                                "1",
+                                "comments"
+                            ],
+                            "host": [
+                                "localhost"
+                            ],
+                            "protocol": "http",
+                            "port": "8080",
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "undefined": ""
+                        }
+                    },
+                    "cookie": [],
+                    "status": "OK",
+                    "code": 200,
+                    "_postman_previewlanguage": "text",
+                    "header": [
+                        {
+                            "key": "Access-Control-Allow-Headers",
+                            "value": "Content-Type, Authorization"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Methods",
+                            "value": "POST, GET, PUT, DELETE, OPTIONS"
+                        },
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Content-Type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "key": "Date",
+                            "value": "Fri, 19 Sep 2025 06:53:16 GMT"
+                        },
+                        {
+                            "key": "Content-Length",
+                            "value": "160"
+                        }
+                    ],
+                    "body": "[{\"ID\":1,\"CreatedAt\":\"2025-09-19T14:49:20.918+08:00\",\"UpdatedAt\":\"2025-09-19T14:49:20.918+08:00\",\"DeletedAt\":null,\"Content\":\"helloworld\",\"UserID\":1,\"PostID\":1}]"
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        }
+    ],
+    "variable": [],
+    "event": [],
+    "auth": {}
+}
